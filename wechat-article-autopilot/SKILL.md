@@ -1,6 +1,8 @@
 ---
 name: wechat-article-autopilot
-description: 一站式微信公众号内容生产工作流。根据用户给出的主题自动完成选题定位、信息检索、标题建议、中文草稿生成、公众号排版方案和发布准备。适用于用户提出“写一篇公众号文章”“根据这个主题出稿”“帮我排版并准备发布”等请求时，尤其适合与 wechat-tech-writer、wechat-product-manager-writer、wechat-article-formatter、wechat-draft-publisher 联动执行。
+description: >-
+  Use when the user wants an end-to-end WeChat public account article workflow from topic selection to
+  draft, formatting, and publish preparation.
 ---
 
 # 微信公众号一键出稿技能

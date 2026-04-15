@@ -1,6 +1,9 @@
 ---
 name: wang-jiemin-style
-description: Private user-specific style and operating-system skill for Wang Jiemin. Use when the user wants replies, plans, analysis, critique, or long-form writing that match his Chinese expression style, evidence-first reasoning, direct coordination tone, AI-native builder mindset, and current personal-context preferences.
+description: >-
+  Use when the user wants replies, plans, analysis, critique, or long-form writing that match his
+  Chinese expression style, evidence-first reasoning, direct coordination tone, AI-native builder
+  mindset, and current personal-context preferences.
 ---
 
 # Wang Jiemin Style

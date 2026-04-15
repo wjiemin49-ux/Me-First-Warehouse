@@ -1,6 +1,8 @@
 ---
 name: wechat-desktop-md-export
-description: Extract Windows desktop WeChat 4.x database keys, decrypt `xwechat_files/<account>/db_storage`, and export conversations to Markdown. Use when the user wants to preserve, inspect, refresh, or analyze desktop WeChat chats as local `.md` files or decrypted SQLite databases.
+description: >-
+  Use when the user wants to preserve, inspect, refresh, or analyze desktop WeChat chats as local
+  `.md` files or decrypted SQLite databases.
 ---
 
 # WeChat Desktop MD Export

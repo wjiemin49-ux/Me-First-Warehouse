@@ -1,6 +1,8 @@
 ---
 name: ai-search-hub
-description: Run the AI Search Hub browser automation scripts for Yuanbao, LongCat, Doubao, Qwen, Gemini, Grok, and MiniMax. Use this skill when the user wants to ask one of those sites a prompt, auto-start or attach to a Chrome DevTools session on port 9222, seed an isolated debug browser profile from the user's local browser data, detect whether login is required, wait for the user to finish logging in if needed, and then continue automatically.
+description: >-
+  Use when the user wants to query Yuanbao, LongCat, Doubao, Qwen, Gemini, Grok, or MiniMax through
+  the AI Search Hub browser automation workflow.
 ---
 
 # AI Search Hub

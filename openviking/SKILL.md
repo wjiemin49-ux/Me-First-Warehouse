@@ -1,6 +1,10 @@
 ---
 name: openviking
-description: "Activate when the user asks about any repository listed in the system prompt under 'OpenViking — Indexed Code Repositories', or when they ask about an external library, framework, or project that may have been indexed. Also activate when the user wants to add, remove, or manage repos. Always search the local codebase first before using this skill."
+description: >-
+  Use when the user asks about any repository listed in the system prompt under 'OpenViking — Indexed
+  Code Repositories', or when they ask about an external library, framework, or project that may have
+  been indexed. Also activate when the user wants to add, remove, or manage repos. Always search the
+  local codebase first before using this skill.
 license: MIT
 compatibility: opencode
 ---

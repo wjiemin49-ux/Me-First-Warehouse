@@ -1,6 +1,7 @@
 ---
 name: ov-server-operate
-description: Operate and maintain OpenViking server - configure, install, start, stop, and cleanup the server. Use when need to setup or manage OpenViking service deployment.
+description: >-
+  Use when setting up, operating, or maintaining an OpenViking server deployment.
 compatibility: OpenViking CLI configured at `~/.openviking/ovcli.conf`
 ---
 

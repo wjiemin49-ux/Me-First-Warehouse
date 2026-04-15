@@ -1,6 +1,7 @@
 ---
 name: ov-search-context
-description: Search context data(memories, skills and resource) from OpenViking Context Database (aka. ov). Trigger this tool when 1. need information that might be stored as memories, skills or resources on OpenViking; 2. is explicitly requested searching files or knowledge; 3. sees `search context`, `search openviking`, `search ov` request.
+description: >-
+  Use when you need to search OpenViking memories, skills, or resources for context.
 compatibility: CLI configured at `~/.openviking/ovcli.conf`
 ---
 # OpenViking (OV) context searching

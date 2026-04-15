@@ -1,6 +1,8 @@
 ---
 name: minimax-trending-music
-description: Generate short-video-ready AI songs with MiniMax Music, save MP3 + lyrics + JSON manifests locally, and shape prompts from KuGou or Douyin-style trend cues. Use when the user mentions MiniMax Music, `music-2.5`, KuGou/抖音/快手热歌参考, viral BGM, batch song generation, local music export, or wants a reusable workflow for Chinese AI music creation.
+description: >-
+  Use when the user mentions MiniMax Music, `music-2.5`, KuGou/抖音/快手热歌参考, viral BGM, batch song
+  generation, local music export, or wants a reusable workflow for Chinese AI music creation.
 ---
 
 # MiniMax Trending Music

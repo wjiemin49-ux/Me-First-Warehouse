@@ -1,6 +1,9 @@
 ---
 name: wechat-article-exporter
-description: Guide use of the official wechat-article-exporter project for downloading and exporting WeChat public account articles. Use when the user wants to export 公众号文章 to HTML, Markdown, DOCX, JSON, Excel, or TXT; filter article lists; retrieve comment or read metrics with their own credentials; or deploy the wechat-article-exporter project locally with Node or Docker.
+description: >-
+  Use when the user wants to export 公众号文章 to HTML, Markdown, DOCX, JSON, Excel, or TXT; filter article
+  lists; retrieve comment or read metrics with their own credentials; or deploy the
+  wechat-article-exporter project locally with Node or Docker.
 ---
 
 # WeChat Article Exporter

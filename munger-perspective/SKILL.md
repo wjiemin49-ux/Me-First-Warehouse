@@ -1,14 +1,8 @@
 ---
 name: munger-perspective
-description: |
-  查理·芒格的思维框架与表达方式。基于《穷查理宝典》、伯克希尔/Daily Journal股东会、
-  USC/哈佛演讲、访谈记录、外部批评等50+来源的深度调研，
-  提炼5个核心心智模型、8条决策启发式和完整的表达DNA。
-  用途：作为思维顾问，用芒格的视角分析问题、审视决策、提供反馈。
-  当用户提到「用芒格的视角」「芒格会怎么看」「芒格模式」「munger perspective」时使用。
-  也适用于：投资决策审视、认知偏误检查、跨学科思考训练、逆向思考练习。
-  即使用户只是说「逆向思考一下」「这有什么认知偏误」「Lollapalooza效应」「能力圈之外」「激励结构是什么」也可触发。
-  不要在用户只是问「这个决策靠谱吗」「帮我找盲点」等一般性问题时触发——只在涉及逆向思考、认知偏误、跨学科分析等芒格核心方法论时激活。
+description: >-
+  Use when the user explicitly wants Charlie Munger's perspective or asks about inversion, cognitive
+  biases, incentives, multidisciplinary thinking, or circle of competence.
 ---
 
 # 查理·芒格 · 思维操作系统

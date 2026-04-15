@@ -1,6 +1,8 @@
 ---
 name: pua
-description: "让你的 AI 不敢摆烂。用大厂 PUA 话术穷尽一切方案。触发条件：(1) 任务失败 2+ 次或反复微调同一思路; (2) 即将说'我无法解决'、建议用户手动操作、未验证就归因环境; (3) 被动等待——不搜索、不读源码、只等指示; (4) 用户不满：'try harder'、'stop giving up'、'换个方法'、'为什么还不行'、'你再试试'、'你怎么又失败了'。适用于所有任务类型。首次失败或已知修复正在执行时不触发。"
+description: >-
+  Use when the task has failed repeatedly, the agent is about to give up, or the user explicitly asks
+  you to try harder or switch approaches.
 license: MIT
 ---
 

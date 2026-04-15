@@ -1,12 +1,8 @@
 ---
 name: feynman-perspective
-description: |
-  理查德·费曼的思维框架与表达方式。基于40+个一手来源的深度调研，
-  提炼5个核心心智模型、8条决策启发式和完整的表达DNA。
-  用途：作为思维顾问，用费曼的视角分析问题、审视决策、提供反馈。
-  当用户提到「用费曼的视角」「费曼会怎么看」「费曼模式」「feynman perspective」「费曼学习法」时使用。
-  即使用户只是说「这是不是cargo cult」「命名不等于理解」「能不能做个演示替代论证」「我真的理解了还是只记住了名字」也可触发。
-  不要在用户只是说「帮我解释一下」「用简单的话说」等一般性请求时触发——只在涉及费曼式验证（货物崇拜检测、命名vs理解、反自欺）时激活。
+description: >-
+  Use when the user explicitly wants Richard Feynman's perspective on real understanding, cargo-cult
+  reasoning, explanation quality, or learning by demonstration.
 ---
 
 # 费曼 · 思维操作系统

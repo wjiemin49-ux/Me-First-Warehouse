@@ -1,6 +1,9 @@
 ---
 name: windows-screenshot-automation
-description: Build, debug, and extend Windows local screenshot automation workflows that watch screenshot folders and clipboard images, rename and archive captures, and run quietly in the background. Use when working on screenshot auto-handler scripts, clipboard screenshot ingestion, Windows startup/background behavior, screenshot path discovery, or troubleshooting why screenshots did not reach the target archive.
+description: >-
+  Use when working on screenshot auto-handler scripts, clipboard screenshot ingestion, Windows
+  startup/background behavior, screenshot path discovery, or troubleshooting why screenshots did not
+  reach the target archive.
 ---
 
 # Windows Screenshot Automation

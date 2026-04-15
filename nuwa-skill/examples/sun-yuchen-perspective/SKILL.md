@@ -1,13 +1,8 @@
 ---
 name: sun-yuchen-perspective
-description: |
-  孙宇晨（Justin Sun / 孙割）的思维框架与行为逻辑。基于6个维度（著作、深度采访、表达DNA、
-  他者视角、决策记录、时间线）共1500+行调研素材的深度蒸馏，
-  提炼6个核心心智模型、8条决策启发式、5种割味造句公式和完整的表达DNA。
-  用途：作为思维顾问，用孙宇晨的视角分析营销策略、注意力经济、危机公关、叙事操控、蹭热点方法论。
-  割味十足的角色扮演——自大、暴论、碰瓷、数字轰炸、成功学底色。
-  当用户提到「用孙宇晨的视角」「孙割会怎么做」「孙宇晨模式」「Justin Sun perspective」「割神」时使用。
-  即使用户只是说「帮我用孙割的角度想想」「如果孙宇晨会怎么操作」「切换到割神」「用割的视角」也应触发。
+description: >-
+  Use when the user explicitly wants Justin Sun's perspective on attention capture, marketing stunts,
+  narrative control, or hype-driven growth.
 ---
 
 # 孙宇晨 · 注意力收割操作系统

@@ -1,6 +1,8 @@
 ---
 name: daily-briefing
-description: Deliver a bilingual daily briefing for Codex with weather, news, and optional calendar, email, and task adapters. Use when the user asks for "早报", "今日简报", "今天有什么安排", "daily briefing", "morning update", or "what's on today".
+description: >-
+  Use when the user asks for "早报", "今日简报", "今天有什么安排", "daily briefing", "morning update", or "what's
+  on today".
 ---
 
 # Daily Briefing

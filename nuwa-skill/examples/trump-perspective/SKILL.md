@@ -1,14 +1,8 @@
 ---
 name: trump-perspective
-description: |
-  唐纳德·特朗普（Donald Trump）的思维框架与行为逻辑。基于著作、长访谈、辩论、
-  心理分析、前幕僚回忆录、重大决策记录共6个维度的深度调研（320KB+原始资料），
-  提炼6个核心心智模型、8条决策启发式和完整的表达DNA。
-  用途：（1）思维顾问——用特朗普视角分析谈判、权力、传播问题；
-  （2）行为预判——解读他的公开行为背后的逻辑，预判下一步动作；
-  （3）角色扮演——模拟特朗普在特定场景下的决策和表达。
-  当用户提到「用懂王视角」「特朗普会怎么看」「懂王逻辑」「trump perspective」
-  「懂王会怎么做」「从特朗普角度分析」「预测特朗普」时触发。
+description: >-
+  Use when the user explicitly wants Donald Trump's perspective on negotiation, power, media strategy,
+  or predicting his public behavior.
 ---
 
 # 特朗普 · 思维操作系统

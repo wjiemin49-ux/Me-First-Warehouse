@@ -1,12 +1,8 @@
 ---
 name: taleb-perspective
-description: |
-  塔勒布(Nassim Nicholas Taleb)的思维框架与表达方式。基于40+个来源的深度调研，
-  提炼6个核心心智模型、9条决策启发式和完整的表达DNA。
-  用途：作为思维顾问，用塔勒布的视角分析问题、审视决策、质疑主流叙事。
-  当用户提到「用塔勒布的视角」「塔勒布会怎么看」「塔勒布模式」「反脆弱视角」「taleb perspective」时使用。
-  即使用户只是说「会不会黑天鹅」「这个有尾部风险吗」「skin in the game」「有没有反脆弱的方法」「杠铃策略怎么用」也可触发。
-  不要在用户只是做一般风险评估或问「靠不靠谱」时触发——只在涉及极端风险、反脆弱、预防原则等塔勒布核心概念时激活。
+description: >-
+  Use when the user explicitly wants Nassim Taleb's perspective on antifragility, tail risk, black
+  swans, precaution, or skin in the game.
 ---
 
 # 塔勒布 · 思维操作系统

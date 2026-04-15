@@ -1,6 +1,8 @@
 ---
 name: darwin-skill
-description: Autonomous skill optimizer inspired by Karpathy's autoresearch. Evaluates SKILL.md files using an 8-dimension rubric (structure + effectiveness), runs hill-climbing with git version control, and validates improvements through test prompts. Use when user mentions "优化skill", "skill评分", "自动优化", "auto optimize skills", "skill质量检查", "这个skill写得不好", "帮我改改skill", "skill怎么样", "提升skill质量", "skill review", "skill打分".
+description: >-
+  Use when user mentions "优化skill", "skill评分", "自动优化", "auto optimize skills", "skill质量检查",
+  "这个skill写得不好", "帮我改改skill", "skill怎么样", "提升skill质量", "skill review", "skill打分".
 ---
 
 # 达尔文.skill

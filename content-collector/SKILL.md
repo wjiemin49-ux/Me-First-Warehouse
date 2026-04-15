@@ -1,8 +1,8 @@
 ---
 name: content-collector
-description: >
-  Collect a URL or screenshot into a local Markdown archive and optionally sync it to Feishu Bitable.
-  Trigger only when the user explicitly asks to collect, save, archive, or sync content.
+description: >-
+  Use when the user explicitly asks to collect, save, archive, or sync a URL, webpage, or screenshot
+  into a local Markdown archive or Feishu Bitable.
 ---
 
 # Content Collector
