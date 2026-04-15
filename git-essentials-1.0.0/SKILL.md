@@ -1,6 +1,8 @@
 ---
 name: git-essentials
-description: Essential Git commands and workflows for version control, branching, and collaboration.
+description: >-
+  Use when the task centers on Git commands, repository setup, branching, commits, remotes, merges,
+  rebases, or history inspection.
 homepage: https://git-scm.com/
 metadata: {"clawdbot":{"emoji":"🌳","requires":{"bins":["git"]}}}
 ---

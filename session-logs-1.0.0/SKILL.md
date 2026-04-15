@@ -1,6 +1,7 @@
 ---
 name: session-logs
-description: Search and analyze your own session logs (older/parent conversations) using jq. Use when the user's request clearly matches this workflow or capability.
+description: >-
+  Use when the user's request clearly matches this workflow or capability.
 metadata: {"openclaw":{"emoji":"📜","requires":{"bins":["jq","rg"]}}}
 ---
 

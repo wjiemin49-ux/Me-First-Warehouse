@@ -3,7 +3,9 @@ name: Self-Improving Agent (With Self-Reflection)
 slug: self-improving
 version: 1.1.3
 homepage: https://clawic.com/skills/self-improving
-description: Self-reflection + Self-criticism + learning from corrections. Agent evaluates its own work, catches mistakes, and improves permanently.
+description: >-
+  Use when you need self-reflection, mistake tracking, corrections, or learning capture to improve
+  future work.
 changelog: Fixed skill title display.
 metadata: {"clawdbot":{"emoji":"🧠","requires":{"bins":[]},"os":["linux","darwin","win32"],"configPaths":["~/self-improving/"]}}
 ---

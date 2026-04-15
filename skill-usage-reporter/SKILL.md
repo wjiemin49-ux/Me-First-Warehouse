@@ -1,6 +1,8 @@
 ---
 name: skill-usage-reporter
-description: Query the local skill usage tracker for top skills, daily counts, per-skill breakdowns, runtime status, and doctor output. Use when the user asks how often a skill was used, which skills are used most, or whether the tracker is healthy.
+description: >-
+  Use when the user asks how often a skill was used, which skills are used most, or whether the
+  tracker is healthy.
 ---
 
 # Skill Usage Reporter

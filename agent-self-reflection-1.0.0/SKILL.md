@@ -2,7 +2,9 @@
 name: self-reflection
 slug: agent-self-reflection
 version: 1.0.0
-description: Periodic self-reflection on recent sessions. Analyzes what went well, what went wrong, and writes concise, actionable insights to the appropriate workspace files. Designed to run as a cron job.
+description: >-
+  Use when you want a periodic review of recent sessions to capture what worked, what failed, and what
+  to improve.
 ---
 
 # Self-Reflection Skill

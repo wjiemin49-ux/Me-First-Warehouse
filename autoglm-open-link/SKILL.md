@@ -1,8 +1,8 @@
 ---
 name: autoglm-open-link
-description: >
-  使用 AutoGLM Open Link 接口打开指定网页并提取页面正文内容。当用户需要读取某个网页详情、提取文章全文、抓取页面正文做摘要或分析时使用此 skill。
-  Token 通过本地服务 http://127.0.0.1:53699/get_token 自动获取，无需手动配置环境变量。
+description: >-
+  Use when the user wants to open a web page and extract its main content for reading, summarizing, or
+  analysis.
 ---
 
 # Autoglm Open Link

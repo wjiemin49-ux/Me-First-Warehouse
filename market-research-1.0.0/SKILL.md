@@ -1,7 +1,9 @@
 ---
 name: Market Research
 slug: market-research
-description: Size markets, analyze competitors, and validate opportunities with practical frameworks and free data sources. Use when the user's request clearly matches this workflow or capability.
+description: >-
+  Use when sizing a market, analyzing competitors, validating an opportunity, or structuring practical
+  market research.
 ---
 
 ## Core Framework

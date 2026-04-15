@@ -1,6 +1,7 @@
 ---
 name: video-frames
-description: Extract frames or short clips from videos using ffmpeg.
+description: >-
+  Use when the user wants to extract frames or short clips from a video with ffmpeg.
 homepage: https://ffmpeg.org
 metadata: {"clawdbot":{"emoji":"🎞️","requires":{"bins":["ffmpeg"]},"install":[{"id":"brew","kind":"brew","formula":"ffmpeg","bins":["ffmpeg"],"label":"Install ffmpeg (brew)"}]}}
 ---

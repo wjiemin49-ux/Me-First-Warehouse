@@ -1,0 +1,58 @@
+﻿timestamp	name	path	description_starts_use_when	words	suspected_mojibake	duplicate_name
+2026-04-15T22:42:57	1password	1password-1.0.1\SKILL.md	False	325	False	False
+2026-04-15T22:42:57	self-reflection	agent-self-reflection-1.0.0\SKILL.md	False	906	False	False
+2026-04-15T22:42:57	aminer-data-search	aminer-open-academic-1.0.5\SKILL.md	False	975	False	False
+2026-04-15T22:42:57	architecture-designer	architecture-designer-0.1.0\SKILL.md	True	491	False	False
+2026-04-15T22:42:57	a-stock-analysis	a-stock-analysis-1.0.0\SKILL.md	True	309	False	False
+2026-04-15T22:42:57	autoglm-browser-agent	autoglm-browser-agent\SKILL.md	False	1452	False	False
+2026-04-15T22:42:57	autoglm-deepresearch	autoglm-deepresearch\SKILL.md	False	335	False	False
+2026-04-15T22:42:57	autoglm-generate-image	autoglm-generate-image\SKILL.md	False	174	False	False
+2026-04-15T22:42:57	autoglm-open-link	autoglm-open-link\SKILL.md	False	176	False	False
+2026-04-15T22:42:57	autoglm-search-image	autoglm-search-image\SKILL.md	False	193	False	False
+2026-04-15T22:42:57	autoglm-websearch	autoglm-websearch\SKILL.md	False	206	False	False
+2026-04-15T22:42:57	automation-workflows	automation-workflows-0.1.0\SKILL.md	False	1656	False	False
+2026-04-15T22:42:57	backtest-expert	backtest-expert-0.1.0\SKILL.md	False	1158	False	False
+2026-04-15T22:42:57	blog-writer	blog-writer-0.1.0\SKILL.md	False	958	False	False
+2026-04-15T22:42:57	brainstorming	brainstorming-0.1.0\SKILL.md	False	516	False	False
+2026-04-15T22:42:57	clawdefender	clawdefender-1\SKILL.md	False	852	False	False
+2026-04-15T22:42:57	Code	code-1.0.4\SKILL.md	False	572	False	False
+2026-04-15T22:42:57	content-strategy	content-strategy-0.1.0\SKILL.md	False	1585	False	False
+2026-04-15T22:42:57	copywriting	copywriting-0.1.0\SKILL.md	False	1680	False	False
+2026-04-15T22:42:57	debug-pro	debug-pro-1.0.0\SKILL.md	True	538	False	False
+2026-04-15T22:42:57	executing-plans	executing-plans-0.1.0\SKILL.md	True	472	False	False
+2026-04-15T22:42:57	feishu-chat-history	feishu-chat-history\SKILL.md	False	494	False	False
+2026-04-15T22:42:57	feishu-cron-reminder	feishu-cron-reminder\SKILL.md	False	295	False	False
+2026-04-15T22:42:57	feishu-doc	feishu-doc-1.2.7\SKILL.md	False	414	False	False
+2026-04-15T22:42:57	feishu-drive	feishu-drive-1.0.0\SKILL.md	True	610	False	False
+2026-04-15T22:42:57	feishu-perm	feishu-perm\SKILL.md	False	463	False	False
+2026-04-15T22:42:57	feishu-screenshot	feishu-screenshot\SKILL.md	False	386	False	False
+2026-04-15T22:42:57	feishu-send-file	feishu-send-file\SKILL.md	False	342	False	False
+2026-04-15T22:42:57	FFmpeg Video Editor	ffmpeg-video-editor-1.0.0\SKILL.md	False	1563	False	False
+2026-04-15T22:42:57	find-skills	find-skills\SKILL.md	False	778	False	False
+2026-04-15T22:42:57	frontend-design	frontend-design-3-0.1.0\SKILL.md	False	629	False	False
+2026-04-15T22:42:57	git-essentials	git-essentials-1.0.0\SKILL.md	False	1244	False	False
+2026-04-15T22:42:57	interview-designer	interview-designer-1.0.0\SKILL.md	False	586	False	False
+2026-04-15T22:42:57	Market Research	market-research-1.0.0\SKILL.md	False	677	False	False
+2026-04-15T22:42:57	Memory	memory-1.0.2\SKILL.md	False	1099	False	False
+2026-04-15T22:42:57	obsidian-ontology-sync	obsidian-ontology-sync-1.0.1\SKILL.md	False	1842	False	False
+2026-04-15T22:42:57	opencode-controller	opencode-controller-1.0.0\SKILL.md	False	443	False	False
+2026-04-15T22:42:57	personal-memory-engine	personal-memory-engine\SKILL.md	True	822	False	False
+2026-04-15T22:42:57	phone-notes-to-personal-engine	phone-notes-to-personal-engine\SKILL.md	True	487	False	False
+2026-04-15T22:42:57	research-paper-writer	research-paper-writer-0.1.0\SKILL.md	False	1309	False	False
+2026-04-15T22:42:57	security-auditor	security-auditor-1.0.0\SKILL.md	True	1571	False	False
+2026-04-15T22:42:57	Self-Improving Agent (With Self-Reflection)	self-improving-1.1.3\SKILL.md	False	1004	False	False
+2026-04-15T22:42:57	SEO (Site Audit + Content Writer + Competitor Analysis)	seo-1.0.3\SKILL.md	False	761	False	False
+2026-04-15T22:42:57	seo-content-writer	seo-content-writer-2.0.0\SKILL.md	False	3150	False	False
+2026-04-15T22:42:57	session-logs	session-logs-1.0.0\SKILL.md	False	678	False	False
+2026-04-15T22:42:57	skill-creator	skill-creator-0.1.0\SKILL.md	False	2538	False	False
+2026-04-15T22:42:57	skill-usage-reporter	skill-usage-reporter\SKILL.md	False	344	False	False
+2026-04-15T22:42:57	skill-vetter	skill-vetter-1.0.0\SKILL.md	False	585	False	False
+2026-04-15T22:42:57	social-content	social-content-generator-0.1.0\SKILL.md	False	3303	False	False
+2026-04-15T22:42:57	Social Media Scheduler	social-media-scheduler-1.0.0\SKILL.md	False	602	False	False
+2026-04-15T22:42:57	supabase-postgres-best-practices	supabase-postgres-best-practices\SKILL.md	False	489	False	False
+2026-04-15T22:42:57	test-runner	test-runner-1.0.0\SKILL.md	True	729	False	False
+2026-04-15T22:42:57	tmux	tmux-1.0.0\SKILL.md	False	719	False	False
+2026-04-15T22:42:57	ui-ux-pro-max	ui-ux-pro-max-0.1.0\SKILL.md	False	496	False	False
+2026-04-15T22:42:57	video-frames	video-frames-1.0.0\SKILL.md	False	235	False	False
+2026-04-15T22:42:57	windows-screenshot-automation	windows-screenshot-automation\SKILL.md	False	587	False	False
+2026-04-15T22:42:57	writing-plans	writing-plans-0.1.0\SKILL.md	True	610	False	False

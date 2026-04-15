@@ -1,8 +1,7 @@
 ---
 name: autoglm-search-image
-description: >
-  使用 AutoGLM 搜图接口，根据用户输入的关键词搜索相关图片。当用户需要搜索图片、查找图片素材等场景时使用此 skill。
-  Token 通过本地服务 http://127.0.0.1:53699/get_token 自动获取，无需手动配置环境变量。
+description: >-
+  Use when the user wants to search for images by keyword with AutoGLM.
 compatibility:
   requires:
     - Python 3.x（标准库，无需额外安装）

@@ -1,6 +1,8 @@
 ---
 name: FFmpeg Video Editor
-description: Generate FFmpeg commands from natural language video editing requests - cut, trim, convert, compress, change aspect ratio, extract audio, and more.
+description: >-
+  Use when the user wants FFmpeg commands for cutting, trimming, converting, compressing, extracting
+  audio, or changing video format or aspect ratio.
 ---
 
 # FFmpeg Video Editor

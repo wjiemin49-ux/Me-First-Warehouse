@@ -1,6 +1,7 @@
 ---
 name: opencode-controller
-description: Control and operate Opencode via slash commands. Use this skill to manage sessions, select models, switch agents (plan/build), and coordinate coding through Opencode. Use when the user's request clearly matches this workflow or capability.
+description: >-
+  Use when controlling Opencode sessions, models, agents, or slash-command workflows.
 ---
 
 # Opencode Controller

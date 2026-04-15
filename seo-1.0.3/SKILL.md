@@ -4,7 +4,9 @@ slug: seo
 version: 1.0.3
 homepage: https://clawic.com/skills/seo
 changelog: "Improved name clarity with key capabilities"
-description: SEO specialist agent with site audits, content writing, keyword research, technical fixes, link building, and ranking strategies. Use when the user's request clearly matches this workflow or capability.
+description: >-
+  Use when the user needs SEO audits, keyword research, content planning, technical SEO fixes, or
+  competitor analysis.
 metadata: {"clawdbot":{"emoji":"🔍","requires":{"bins":[]},"os":["linux","darwin","win32"]}}
 ---
 

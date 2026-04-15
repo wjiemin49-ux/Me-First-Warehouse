@@ -1,6 +1,7 @@
 ---
 name: feishu-doc
-description: Fetch content from Feishu (Lark) Wiki, Docs, Sheets, and Bitable. Automatically resolves Wiki URLs to real entities and converts content to Markdown.
+description: >-
+  Use when the user wants to fetch or read content from Feishu or Lark Wiki, Docs, Sheets, or Bitable.
 tags: [feishu, lark, wiki, doc, sheet, document, reader, writer]
 ---
 

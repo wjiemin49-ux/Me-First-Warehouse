@@ -1,6 +1,8 @@
 ---
 name: obsidian-ontology-sync
-description: Bidirectional sync between Obsidian PKM (human-friendly notes) and structured ontology (machine-queryable graph). Automatically extracts entities and relationships from markdown, maintains ontology graph, and provides feedback to improve note structure. Run sync every few hours via cron.
+description: >-
+  Use when syncing Obsidian notes with a structured ontology graph or improving note-to-graph
+  extraction workflows.
 metadata:
   {
     "tags": ["obsidian", "ontology", "knowledge-graph", "pkm", "automation"],

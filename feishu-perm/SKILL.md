@@ -1,7 +1,8 @@
 ---
 name: feishu-perm
-description: |
-  Feishu permission management for documents and files. Activate when user mentions sharing, permissions, collaborators.
+description: >-
+  Use when the user mentions sharing, permissions, collaborators, or access control for Feishu
+  documents or files.
 ---
 
 # Feishu Permission Tool

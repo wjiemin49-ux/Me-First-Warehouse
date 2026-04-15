@@ -1,12 +1,10 @@
 ---
 name: feishu-send-file
-description: >
-  Send files to a Feishu group or user via REST API. Use when the user
-  explicitly asks to send a file, attachment, or document to a Feishu
-  chat/group. Triggers: "发文件到飞书", "把这个文件发到群里",
-  "send file to feishu", "发个附件".
-  NOT for: sending text messages (use message tool), sending images/screenshots
-  (use feishu-screenshot skill), or reading documents (use feishu-doc skill).
+description: >-
+  Use when the user explicitly asks to send a file, attachment, or document to a Feishu chat/group.
+  Triggers: "发文件到飞书", "把这个文件发到群里", "send file to feishu", "发个附件". NOT for: sending text messages (use
+  message tool), sending images/screenshots (use feishu-screenshot skill), or reading documents (use
+  feishu-doc skill).
 ---
 
 # Feishu Send File

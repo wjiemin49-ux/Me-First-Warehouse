@@ -1,11 +1,9 @@
 ---
 name: feishu-screenshot
-description: >
-  Capture macOS screenshots and send to Feishu. Use when the user asks to
-  take a screenshot and share it via Feishu. Triggers: "截个屏发飞书",
-  "截屏", "screenshot", "take a screenshot and send".
-  NOT for: sending existing files (use feishu-send-file skill),
-  or sending text messages (use message tool).
+description: >-
+  Use when the user asks to take a screenshot and share it via Feishu. Triggers: "截个屏发飞书", "截屏",
+  "screenshot", "take a screenshot and send". NOT for: sending existing files (use feishu-send-file
+  skill), or sending text messages (use message tool).
 ---
 
 # Feishu Screenshot

@@ -1,12 +1,10 @@
 ---
 name: feishu-chat-history
-description: >
-  Fetch and summarize Feishu group chat history. Use when the user asks
-  to read, review, or summarize messages from a Feishu group chat.
-  Triggers: "看群聊记录", "群里聊了啥", "帮我看看这个群", "群消息历史",
-  "chat history", "what did the group discuss".
-  NOT for: sending messages (use message tool), reading documents
-  (use feishu-doc skill), or wiki operations (use feishu-wiki skill).
+description: >-
+  Use when the user asks to read, review, or summarize messages from a Feishu group chat. Triggers:
+  "看群聊记录", "群里聊了啥", "帮我看看这个群", "群消息历史", "chat history", "what did the group discuss". NOT for: sending
+  messages (use message tool), reading documents (use feishu-doc skill), or wiki operations (use
+  feishu-wiki skill).
 ---
 
 # Feishu Chat History

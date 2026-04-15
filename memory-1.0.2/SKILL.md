@@ -3,7 +3,9 @@ name: Memory
 slug: memory
 version: 1.0.2
 homepage: https://clawic.com/skills/memory
-description: Infinite organized memory that complements your agent's built-in memory with unlimited categorized storage.
+description: >-
+  Use when you need an auxiliary local memory system with categorized notes, setup guidance, or memory
+  maintenance workflows.
 changelog: Redesigned as complementary system, user-defined categories, optional sync from built-in memory.
 metadata: {"clawdbot":{"emoji":"🧠","requires":{"bins":[]},"os":["linux","darwin","win32"]}}
 ---

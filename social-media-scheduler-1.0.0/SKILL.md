@@ -1,6 +1,7 @@
 ---
 name: Social Media Scheduler
-description: Plan, draft, and organize social media content across platforms. Create content calendars, write platform-optimized posts, and maintain consistent posting schedules. Use when the user's request clearly matches this workflow or capability.
+description: >-
+  Use when planning, drafting, organizing, or scheduling social media content across platforms.
 ---
 
 # Social Media Scheduler
