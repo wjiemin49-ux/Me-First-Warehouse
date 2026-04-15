@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roundtable Debate"
+  short_description: "Run a six-perspective roundtable debate"
+  default_prompt: "Use $roundtable-debate to run a six-seat perspective debate on this question and give a final verdict."
