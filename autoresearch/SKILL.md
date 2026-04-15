@@ -49,362 +49,115 @@ For ALL commands (`/autoresearch`, `/autoresearch:plan`, `/autoresearch:debug`, 
 
 ### /autoresearch:security — Autonomous Security Audit
 
-Runs a comprehensive security audit using the autoresearch loop pattern. Generates a full STRIDE threat model, maps attack surfaces, then iteratively tests each vulnerability vector — logging findings with severity, OWASP category, and code evidence.
+Runs a STRIDE + OWASP-oriented security audit through the autoresearch loop.
 
-Load: `references/security-workflow.md` for full protocol.
+Load: `references/security-workflow.md` for the full protocol.
 
-**What it does:**
+Key behaviors:
 
-1. **Codebase Reconnaissance** — scans tech stack, dependencies, configs, API routes
-2. **Asset Identification** — catalogs data stores, auth systems, external services, user inputs
-3. **Trust Boundary Mapping** — browser↔server, public↔authenticated, user↔admin, CI/CD↔prod
-4. **STRIDE Threat Model** — Spoofing, Tampering, Repudiation, Info Disclosure, DoS, Elevation of Privilege
-5. **Attack Surface Map** — entry points, data flows, abuse paths
-6. **Autonomous Loop** — iteratively tests each vector, validates with code evidence, logs findings
-7. **Final Report** — severity-ranked findings with mitigations, coverage matrix, iteration log
+- Recon the codebase, assets, trust boundaries, and attack surface before testing.
+- Require code evidence for every finding: file location plus attack scenario.
+- Track coverage across OWASP Top 10 and STRIDE, then write structured reports under `security/{YYMMDD}-{HHMM}-{audit-slug}/`.
 
-**Key behaviors:**
-- Follows red-team adversarial mindset (Security Adversary, Supply Chain, Insider Threat, Infra Attacker)
-- Every finding requires **code evidence** (file:line + attack scenario) — no theoretical fluff
-- Tracks OWASP Top 10 + STRIDE coverage, prints coverage summary every 5 iterations
-- Composite metric: `(owasp_tested/10)*50 + (stride_tested/6)*30 + min(findings, 20)` — higher is better
-- Creates `security/{YYMMDD}-{HHMM}-{audit-slug}/` folder with structured reports:
-  `overview.md`, `threat-model.md`, `attack-surface-map.md`, `findings.md`, `owasp-coverage.md`, `dependency-audit.md`, `recommendations.md`, `security-audit-results.tsv`
+Key flags:
 
-**Flags:**
-
-| Flag | Purpose |
-|------|---------|
-| `--diff` | Delta mode — only audit files changed since last audit |
-| `--fix` | After audit, auto-fix confirmed Critical/High findings using autoresearch loop |
-| `--fail-on {severity}` | Exit non-zero if findings meet threshold (for CI/CD gating) |
-
-**Usage:**
-```
-# Unlimited — keep finding vulnerabilities until interrupted
-/autoresearch:security
-
-# Bounded — exactly 10 security sweep iterations
-/autoresearch:security
-Iterations: 10
-
-# With focused scope
-/autoresearch:security
-Scope: src/api/**/*.ts, src/middleware/**/*.ts
-Focus: authentication and authorization flows
-
-# Delta mode — only audit changed files since last audit
-/autoresearch:security --diff
-
-# Auto-fix confirmed Critical/High findings after audit
-/autoresearch:security --fix
-Iterations: 15
-
-# CI/CD gate — fail pipeline if any Critical findings
-/autoresearch:security --fail-on critical
-Iterations: 10
-
-# Combined — delta audit + fix + gate
-/autoresearch:security --diff --fix --fail-on critical
-Iterations: 15
-```
-
-**Inspired by:**
-- [Strix](https://github.com/usestrix/strix) — AI-powered security testing with proof-of-concept validation
-- `/plan red-team` — adversarial review with hostile reviewer personas
-- OWASP Top 10 (2021) — industry-standard vulnerability taxonomy
-- STRIDE — Microsoft's threat modeling framework
+- `--diff` — audit only files changed since the last audit
+- `--fix` — auto-fix confirmed Critical/High findings after the audit
+- `--fail-on {severity}` — exit non-zero if findings meet the threshold
 
 ### /autoresearch:ship — Universal Shipping Workflow
 
-Ship anything — code, content, marketing, sales, research, or design — through a structured 8-phase workflow that applies autoresearch loop principles to the last mile.
+Ships code, content, marketing, research, or design through an identify → checklist → prepare → dry-run → ship → verify workflow.
 
-Load: `references/ship-workflow.md` for full protocol.
+Load: `references/ship-workflow.md` for the full protocol.
 
-**What it does:**
+Key behaviors:
 
-1. **Identify** — auto-detect what you're shipping (code PR, deployment, blog post, email campaign, sales deck, research paper, design assets)
-2. **Inventory** — assess current state and readiness gaps
-3. **Checklist** — generate domain-specific pre-ship gates (all mechanically verifiable)
-4. **Prepare** — autoresearch loop to fix failing checklist items until 100% pass
-5. **Dry-run** — simulate the ship action without side effects
-6. **Ship** — execute the actual delivery (merge, deploy, publish, send)
-7. **Verify** — post-ship health check confirms it landed
-8. **Log** — record shipment to `ship-log.tsv` for traceability
+- Auto-detect what is being shipped and generate mechanically verifiable gates.
+- Use the autoresearch loop to clear readiness failures before the actual ship step.
+- Write shipment artifacts under `ship/{YYMMDD}-{HHMM}-{ship-slug}/`.
 
-**Supported shipment types:**
+Key flags:
 
-| Type | Example Ship Actions |
-|------|---------------------|
-| `code-pr` | `gh pr create` with full description |
-| `code-release` | Git tag + GitHub release |
-| `deployment` | CI/CD trigger, `kubectl apply`, push to deploy branch |
-| `content` | Publish via CMS, commit to content branch |
-| `marketing-email` | Send via ESP (SendGrid, Mailchimp) |
-| `marketing-campaign` | Activate ads, launch landing page |
-| `sales` | Send proposal, share deck |
-| `research` | Upload to repository, submit paper |
-| `design` | Export assets, share with stakeholders |
-
-**Flags:**
-
-| Flag | Purpose |
-|------|---------|
-| `--dry-run` | Validate everything but don't actually ship (stop at Phase 5) |
-| `--auto` | Auto-approve dry-run gate if no errors |
-| `--force` | Skip non-critical checklist items (blockers still enforced) |
-| `--rollback` | Undo the last ship action (if reversible) |
-| `--monitor N` | Post-ship monitoring for N minutes |
-| `--type <type>` | Override auto-detection with explicit shipment type |
-| `--checklist-only` | Only generate and evaluate checklist (stop at Phase 3) |
-
-**Usage:**
-```
-# Auto-detect and ship (interactive)
-/autoresearch:ship
-
-# Ship code PR with auto-approve
-/autoresearch:ship --auto
-
-# Dry-run a deployment before going live
-/autoresearch:ship --type deployment --dry-run
-
-# Ship with post-deployment monitoring
-/autoresearch:ship --monitor 10
-
-# Prepare iteratively then ship
-/autoresearch:ship
-Iterations: 5
-
-# Just check if something is ready to ship
-/autoresearch:ship --checklist-only
-
-# Ship a blog post
-/autoresearch:ship
-Target: content/blog/my-new-post.md
-Type: content
-
-# Ship a sales deck
-/autoresearch:ship --type sales
-Target: decks/q1-proposal.pdf
-
-# Rollback a bad deployment
-/autoresearch:ship --rollback
-```
-
-**Composite metric (for bounded loops):**
-```
-ship_score = (checklist_passing / checklist_total) * 80
-           + (dry_run_passed ? 15 : 0)
-           + (no_blockers ? 5 : 0)
-```
-Score of 100 = fully ready. Below 80 = not shippable.
-
-**Output directory:** Creates `ship/{YYMMDD}-{HHMM}-{ship-slug}/` with `checklist.md`, `ship-log.tsv`, `summary.md`.
+- `--dry-run` — validate without actually shipping
+- `--auto` — auto-approve a clean dry-run gate
+- `--rollback` — undo the last reversible ship action
+- `--monitor N` — run post-ship monitoring for N minutes
+- `--type <type>` — override auto-detection
+- `--checklist-only` — stop after checklist evaluation
 
 ### /autoresearch:scenario — Scenario-Driven Use Case Generator
 
-Autonomous scenario exploration engine that generates, expands, and stress-tests use cases from a seed scenario. Discovers edge cases, failure modes, and derivative scenarios that manual analysis misses.
+Generates, expands, and stress-tests scenarios from a seed situation to uncover edge cases, failures, abuse paths, and derivative use cases.
 
-Load: `references/scenario-workflow.md` for full protocol.
+Load: `references/scenario-workflow.md` for the full protocol.
 
-**What it does:**
+Key behaviors:
 
-1. **Seed Analysis** — parse scenario, identify actors, goals, preconditions, components
-2. **Decomposition** — break into 12 exploration dimensions (happy path, error, edge case, abuse, scale, concurrent, temporal, data variation, permission, integration, recovery, state transition)
-3. **Situation Generation** — create one concrete situation per iteration from unexplored dimensions
-4. **Classification** — deduplicate (new/variant/duplicate/out-of-scope/low-value)
-5. **Expansion** — derive edge cases, what-ifs, failure modes from each kept situation
-6. **Logging** — record to scenario-results.tsv with dimension, severity, classification
-7. **Repeat** — pick next unexplored dimension/combination, iterate
+- Decompose the scenario across exploration dimensions like happy path, errors, permissions, scale, abuse, and recovery.
+- Keep only concrete, non-duplicate situations with trigger, flow, and expected outcome.
+- Write artifacts under `scenario/{YYMMDD}-{HHMM}-{slug}/`.
 
-**Key behaviors:**
-- Adaptive interactive setup: 4-8 questions based on how much context the user provides
-- 12 exploration dimensions ensure comprehensive coverage
-- Domain-specific templates (software, product, business, security, marketing)
-- Every situation requires concrete trigger, flow, and expected outcome — no vague "something goes wrong"
-- Composite metric: `scenarios_generated*10 + edge_cases_found*15 + (dimensions_covered/12)*30 + unique_actors*5`
-- Creates `scenario/{YYMMDD}-{HHMM}-{slug}/` with: `scenarios.md`, `use-cases.md`, `edge-cases.md`, `scenario-results.tsv`, `summary.md`
+Key flags:
 
-**Flags:**
-
-| Flag | Purpose |
-|------|---------|
-| `--domain <type>` | Set domain (software, product, business, security, marketing) |
-| `--depth <level>` | Exploration depth: shallow (10), standard (25), deep (50+) |
-| `--scope <glob>` | Limit to specific files/features |
-| `--format <type>` | Output: use-cases, user-stories, test-scenarios, threat-scenarios, mixed |
-| `--focus <area>` | Prioritize dimension: edge-cases, failures, security, scale |
-
-**Usage:**
-```
-# Unlimited — keep exploring until interrupted
-/autoresearch:scenario
-
-# Bounded with context
-/autoresearch:scenario
-Scenario: User attempts checkout with multiple payment methods
-Domain: software
-Depth: standard
-Iterations: 25
-
-# Quick edge case scan
-/autoresearch:scenario --depth shallow --focus edge-cases
-Scenario: File upload feature for profile pictures
-
-# Security-focused
-/autoresearch:scenario --domain security
-Scenario: OAuth2 login flow with third-party providers
-Iterations: 30
-
-# Generate test scenarios
-/autoresearch:scenario --format test-scenarios --domain software
-Scenario: REST API pagination with filtering and sorting
-```
+- `--domain <type>` — software, product, business, security, or marketing
+- `--depth <level>` — shallow, standard, or deep exploration
+- `--scope <glob>` — limit files or features
+- `--format <type>` — use-cases, user-stories, test-scenarios, threat-scenarios, or mixed
+- `--focus <area>` — edge-cases, failures, security, scale, and so on
 
 ### /autoresearch:predict — Multi-Persona Swarm Prediction
 
-Multi-perspective code analysis using swarm intelligence principles. Simulates 3-5 expert personas (Architect, Security Analyst, Performance Engineer, Reliability Engineer, Devil's Advocate) that independently analyze code, debate findings, and reach consensus — all within Claude's native context. Zero external dependencies.
+Runs multi-persona analysis on a codebase or scope using expert roles like Architect, Security, Performance, Reliability, and Devil's Advocate.
 
-Load: `references/predict-workflow.md` for full protocol.
+Load: `references/predict-workflow.md` for the full protocol.
 
-**What it does:**
+Key behaviors:
 
-1. **Codebase Reconnaissance** — scan files, extract entities, map dependencies into knowledge .md files
-2. **Persona Generation** — create 3-5 expert personas from codebase context
-3. **Independent Analysis** — each persona analyzes code from their unique perspective
-4. **Structured Debate** — 1-2 rounds of cross-examination with mandatory Devil's Advocate dissent
-5. **Consensus** — synthesizer aggregates findings with confidence scores + anti-herd check
-6. **Knowledge Output** — write predict/ folder with codebase-analysis.md, dependency-map.md, component-clusters.md
-7. **Report** — generate findings.md, hypothesis-queue.md, overview.md
-8. **Handoff** — write handoff.json for optional --chain to debug/security/fix/ship/scenario
+- Generate 3-8 personas from codebase context, run independent analysis, then force structured debate.
+- Preserve dissent and minority findings instead of collapsing to consensus too early.
+- Write artifacts under `predict/{YYMMDD}-{HHMM}-{slug}/`, including `handoff.json` for chaining.
 
-**Key behaviors:**
-- File-based knowledge representation: .md files ARE the knowledge graph, zero external deps
-- Git-hash stamping: every output embeds commit SHA for staleness detection
-- Incremental updates: only re-analyzes files changed since last run
-- Anti-herd mechanism: Devil's Advocate mandatory, groupthink detection via flip rate + entropy
-- Empirical evidence always trumps swarm prediction when chained with autoresearch loop
-- Composite metric: `findings_confirmed*15 + findings_probable*8 + minority_preserved*3 + (personas/total)*20 + (rounds/planned)*10 + anti_herd_passed*5`
-- Creates `predict/{YYMMDD}-{HHMM}-{slug}/` folder with: `overview.md`, `codebase-analysis.md`, `dependency-map.md`, `component-clusters.md`, `persona-debates.md`, `hypothesis-queue.md`, `findings.md`, `predict-results.tsv`, `handoff.json`
+Key flags:
 
-**Flags:**
-
-| Flag | Purpose |
-|------|---------|
-| `--chain <targets>` | Chain to tools. Single: `--chain debug`. Multi: `--chain scenario,debug,fix` (sequential) |
-| `--personas N` | Number of personas (default: 5, range: 3-8) |
-| `--rounds N` | Debate rounds (default: 2, range: 1-3) |
-| `--depth <level>` | Depth preset: shallow (3 personas, 1 round), standard (5, 2), deep (8, 3) |
-| `--adversarial` | Use adversarial persona set (Red Team, Blue Team, Insider, Supply Chain, Judge) |
-| `--budget <N>` | Max total findings across all personas (default: 40) |
-| `--fail-on <severity>` | Exit non-zero if findings at or above severity (for CI/CD) |
-| `--scope <glob>` | Limit analysis to specific files |
-
-**Usage:**
-```
-# Standard analysis
-/autoresearch:predict
-Scope: src/**/*.ts
-Goal: Find reliability issues
-
-# Quick security scan
-/autoresearch:predict --depth shallow --chain security
-Scope: src/api/**
-
-# Deep analysis with adversarial debate
-/autoresearch:predict --depth deep --adversarial
-Goal: Pre-deployment quality audit
-
-# CI/CD gate
-/autoresearch:predict --fail-on critical --budget 20
-Scope: src/**
-Iterations: 1
-
-# Chain to debug for hypothesis-driven investigation
-/autoresearch:predict --chain debug
-Scope: src/auth/**
-Goal: Investigate intermittent 500 errors
-
-# Multi-chain: predict → scenario → debug → fix (sequential pipeline)
-/autoresearch:predict --chain scenario,debug,fix
-Scope: src/**
-Goal: Full quality pipeline for new feature
-```
+- `--chain <targets>` — hand findings into debug, security, fix, ship, or scenario
+- `--personas N` / `--rounds N` — control swarm size and debate depth
+- `--depth <level>` — shallow, standard, or deep presets
+- `--adversarial` — use adversarial personas
+- `--budget <N>` / `--fail-on <severity>` — cap or gate findings
+- `--scope <glob>` — limit analysis scope
 
 ### /autoresearch:learn — Autonomous Codebase Documentation Engine
 
-Scouts codebase structure, learns patterns and architecture, generates/updates comprehensive documentation — then validates and iteratively improves until docs match codebase reality.
+Learns a codebase, generates or updates docs, validates them mechanically, then iterates until docs match the codebase.
 
-Load: `references/learn-workflow.md` for full protocol.
+Load: `references/learn-workflow.md` for the full protocol.
 
-**What it does:**
+Modes:
 
-1. **Scout** — parallel codebase reconnaissance with scale awareness and monorepo detection
-2. **Analyze** — project type classification, tech stack detection, staleness measurement
-3. **Map** — dynamic doc discovery (`docs/*.md`), gap analysis, conditional doc selection
-4. **Generate** — spawn docs-manager with structured prompt template and full context
-5. **Validate** — mechanical verification (code refs, links, completeness, size compliance)
-6. **Fix** — validation-fix loop: re-generate failed docs with feedback (max 3 retries)
-7. **Finalize** — inventory check, git diff summary, size compliance
-8. **Log** — record results to learn-results.tsv
-
-**4 Modes:**
-
-| Mode | Purpose | Autoresearch Loop? |
-|------|---------|-------------------|
-| `init` | Learn codebase from scratch, generate all docs | Yes — validate-fix cycle |
-| `update` | Learn what changed, refresh existing docs | Yes — validate-fix cycle |
-| `check` | Read-only health/staleness assessment | No — diagnostic only |
-| `summarize` | Quick codebase summary with file inventory | Minimal — size check only |
-
-**Key behaviors:**
-- Fully dynamic doc discovery — scans `docs/*.md`, no hardcoded file lists
-- State-aware mode detection — auto-selects init/update based on docs/ state
-- Project-type-adaptive — creates deployment-guide.md only if deployment config exists
-- Validation-fix loop capped at 3 retries — escalates to user if unresolved
-- Scale-aware scouting — adjusts parallelism for 5k+ file codebases
-- Composite metric: `learn_score = validation%×0.5 + coverage%×0.3 + size_compliance%×0.2`
-- Creates `learn/{YYMMDD}-{HHMM}-{slug}/` with: `learn-results.tsv`, `summary.md`, `validation-report.md`, `scout-context.md`
-
-**Flags:**
-
-| Flag | Purpose |
+| Mode | Purpose |
 |------|---------|
-| `--mode <mode>` | Operation: init, update, check, summarize (default: auto-detect) |
-| `--scope <glob>` | Limit codebase learning to specific dirs |
-| `--depth <level>` | Doc comprehensiveness: quick, standard, deep |
-| `--scan` | Force fresh scout in summarize mode |
-| `--topics <list>` | Focus summarize on specific topics |
-| `--file <name>` | Selective update — target single doc |
-| `--no-fix` | Skip validation-fix loop |
-| `--format <fmt>` | Output format: markdown (default). Planned: confluence, rst, html |
+| `init` | Generate docs from scratch |
+| `update` | Refresh docs after changes |
+| `check` | Read-only health and staleness review |
+| `summarize` | Quick summary with inventory |
 
-**Usage:**
-```
-# Auto-detect mode and learn
-/autoresearch:learn
+Key behaviors:
 
-# Initialize docs for new project
-/autoresearch:learn --mode init --depth deep
+- Discover docs dynamically instead of relying on hardcoded file lists.
+- Auto-select mode from repository state when possible.
+- Run a validation-fix loop, capped at 3 retries, before finalizing.
+- Write artifacts under `learn/{YYMMDD}-{HHMM}-{slug}/`.
 
-# Update docs after changes
-/autoresearch:learn --mode update
-Iterations: 3
+Key flags:
 
-# Read-only health check
-/autoresearch:learn --mode check
-
-# Quick summary
-/autoresearch:learn --mode summarize --scan
-
-# Selective update of one doc
-/autoresearch:learn --mode update --file system-architecture.md
-
-# Scoped learning
-/autoresearch:learn --scope src/api/**
-Iterations: 5
-```
+- `--mode <mode>` — init, update, check, or summarize
+- `--scope <glob>` — limit learning scope
+- `--depth <level>` — quick, standard, or deep docs
+- `--scan` — force fresh scout in summarize mode
+- `--topics <list>` / `--file <name>` — focus on specific docs or topics
+- `--no-fix` — skip validation-fix loop
+- `--format <fmt>` — output format, markdown by default
 
 ### /autoresearch:plan — Goal → Configuration Wizard
 
