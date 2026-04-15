@@ -1,0 +1,27 @@
+# Runtime and local-only artifacts
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.cache/
+**/*.log
+
+# Local secrets and machine-specific config
+**/.env
+**/.env.*
+!**/.env.example
+**/*secret*.json
+**/*token*.json
+**/credentials*
+
+# Generated local outputs
+**/mcp_output/
+**/outputs/
+**/tmp/
+**/temp/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wang Jiemin Style"
+  short_description: "Private Wang Jiemin voice and operating-style reference."
+  default_prompt: "Use $wang-jiemin-style to write, plan, or critique in Wang Jiemin's style for this user."

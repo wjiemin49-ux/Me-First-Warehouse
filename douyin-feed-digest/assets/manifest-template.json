@@ -1,0 +1,10 @@
+{
+  "platform": "douyin",
+  "mode": "backend-only",
+  "output_style": "recommended-digest",
+  "workflow_version": "2.0.0",
+  "session_id": "",
+  "created_at": "",
+  "target_count": 5,
+  "entries": []
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MiniMax Trending Music"
+  short_description: "Generate MiniMax songs with viral-ready prompts"
+  default_prompt: "Use $minimax-trending-music to generate short-video-ready MiniMax songs with MP3 and lyrics saved locally."

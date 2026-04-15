@@ -1,0 +1,41 @@
+{
+  "language_mode": "auto",
+  "timezone": "Asia/Shanghai",
+  "location": "Shanghai, China",
+  "sections": {
+    "weather": true,
+    "calendar": false,
+    "email": false,
+    "news": true,
+    "tasks": false
+  },
+  "news": {
+    "topics": [
+      "AI",
+      "technology",
+      "productivity"
+    ],
+    "max_headlines": 3
+  },
+  "sources": {
+    "calendar": {
+      "type": "",
+      "command": "",
+      "file_path": ""
+    },
+    "email": {
+      "type": "",
+      "command": "",
+      "file_path": ""
+    },
+    "tasks": {
+      "type": "",
+      "command": "",
+      "file_path": ""
+    }
+  },
+  "output": {
+    "tone": "concise",
+    "show_section_when_unconfigured": true
+  }
+}

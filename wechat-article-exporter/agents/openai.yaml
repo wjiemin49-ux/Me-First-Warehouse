@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeChat Exporter"
+  short_description: "Use the WeChat article exporter docs and site safely"
+  default_prompt: "Use $wechat-article-exporter to guide exporting articles or deploying the wechat-article-exporter project."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeChat Desktop Export"
+  short_description: "Export desktop WeChat 4.x chats into decrypted DBs and Markdown."
+  default_prompt: "Use $wechat-desktop-md-export to extract my desktop WeChat key, decrypt db_storage, and export chats to Markdown."
