@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal Memory Engine"
+  short_description: "Run a silent long-term memory, profile, and methodology archive for Codex"
+  default_prompt: "Use the personal-memory-engine workflow to maintain the local memory system, keep a live scratchpad paired with the canonical session insight during active conversations, use dual-layer modeling with foundational dimensions plus the 13-dimension life ledger when handling personal materials, consolidate only qualified updates into canonical memory, and keep user-facing replies clean unless the user asks to inspect memory."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phone Notes Corpus"
+  short_description: "Export vivo Notes and prep a year-bucketed corpus."
+  default_prompt: "Use $phone-notes-to-personal-engine to export the connected vivo Notes app and prepare a year-bucketed corpus for personal-engine analysis."

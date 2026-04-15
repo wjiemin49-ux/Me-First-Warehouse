@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows Screenshot Automation"
+  short_description: "Build and debug Windows screenshot + clipboard handlers"
+  default_prompt: "Help me build, configure, or troubleshoot a Windows screenshot automation workflow that watches screenshot folders and clipboard images, renames and archives captures, and runs quietly on startup."
